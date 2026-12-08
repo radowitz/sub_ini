@@ -3588,8 +3588,7 @@ add address=218.240.168.0/24 list=Chnroute
 add address=218.240.176.0/20 list=Chnroute
 add address=218.241.16.0/21 list=Chnroute
 add address=218.241.96.0/20 list=Chnroute
-add address=218.241.113.0/24 list=Chnroute
-add address=218.241.114.0/23 list=Chnroute
+add address=218.241.112.0/22 list=Chnroute
 add address=218.241.116.0/23 list=Chnroute
 add address=218.241.118.0/24 list=Chnroute
 add address=218.241.121.0/24 list=Chnroute
