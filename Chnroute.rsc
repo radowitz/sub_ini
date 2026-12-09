@@ -68,10 +68,6 @@ add address=14.134.0.0/15 list=Chnroute
 add address=14.144.0.0/12 list=Chnroute
 add address=14.204.0.0/15 list=Chnroute
 add address=14.208.0.0/12 list=Chnroute
-add address=14.226.104.0/21 list=Chnroute
-add address=14.226.168.0/21 list=Chnroute
-add address=14.227.96.0/20 list=Chnroute
-add address=14.227.192.0/20 list=Chnroute
 add address=14.255.16.0/24 list=Chnroute
 add address=14.255.238.0/24 list=Chnroute
 add address=14.255.254.0/24 list=Chnroute
@@ -3796,7 +3792,7 @@ add address=222.240.0.0/13 list=Chnroute
 add address=222.248.0.0/15 list=Chnroute
 add address=223.0.1.0/24 list=Chnroute
 add address=223.0.2.0/24 list=Chnroute
-add address=223.0.11.0/24 list=Chnroute
+add address=223.0.8.0/22 list=Chnroute
 add address=223.0.12.0/23 list=Chnroute
 add address=223.0.15.0/24 list=Chnroute
 add address=223.0.16.0/24 list=Chnroute
