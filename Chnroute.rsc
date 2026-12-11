@@ -979,7 +979,7 @@ add address=103.78.126.0/23 list=Chnroute
 add address=103.78.228.0/22 list=Chnroute
 add address=103.79.24.0/22 list=Chnroute
 add address=103.79.200.0/22 list=Chnroute
-add address=103.79.229.0/24 list=Chnroute
+add address=103.79.228.0/23 list=Chnroute
 add address=103.81.4.0/22 list=Chnroute
 add address=103.81.72.0/22 list=Chnroute
 add address=103.81.120.0/22 list=Chnroute
@@ -1560,10 +1560,8 @@ add address=113.31.192.0/20 list=Chnroute
 add address=113.44.0.0/16 list=Chnroute
 add address=113.45.0.0/18 list=Chnroute
 add address=113.45.64.0/19 list=Chnroute
-add address=113.45.96.0/22 list=Chnroute
-add address=113.45.102.0/23 list=Chnroute
-add address=113.45.104.0/21 list=Chnroute
-add address=113.45.112.0/22 list=Chnroute
+add address=113.45.96.0/20 list=Chnroute
+add address=113.45.112.0/21 list=Chnroute
 add address=113.45.120.0/22 list=Chnroute
 add address=113.45.128.0/17 list=Chnroute
 add address=113.46.0.0/16 list=Chnroute
@@ -1838,6 +1836,7 @@ add address=116.218.0.0/18 list=Chnroute
 add address=116.218.64.0/19 list=Chnroute
 add address=116.218.128.0/20 list=Chnroute
 add address=116.218.144.0/21 list=Chnroute
+add address=116.218.152.0/22 list=Chnroute
 add address=116.224.0.0/12 list=Chnroute
 add address=116.242.0.0/16 list=Chnroute
 add address=116.246.0.0/15 list=Chnroute
@@ -2635,6 +2634,7 @@ add address=156.107.160.0/23 list=Chnroute
 add address=156.107.170.0/24 list=Chnroute
 add address=156.107.179.0/24 list=Chnroute
 add address=156.107.181.0/24 list=Chnroute
+add address=156.224.128.0/19 list=Chnroute
 add address=156.232.9.0/24 list=Chnroute
 add address=156.232.10.0/23 list=Chnroute
 add address=157.0.0.0/16 list=Chnroute
@@ -2783,9 +2783,6 @@ add address=180.184.160.0/20 list=Chnroute
 add address=180.184.176.0/21 list=Chnroute
 add address=180.184.184.0/22 list=Chnroute
 add address=180.184.192.0/18 list=Chnroute
-add address=180.186.38.0/23 list=Chnroute
-add address=180.186.40.0/22 list=Chnroute
-add address=180.186.44.0/24 list=Chnroute
 add address=180.188.24.0/21 list=Chnroute
 add address=180.188.32.0/22 list=Chnroute
 add address=180.188.44.0/22 list=Chnroute
