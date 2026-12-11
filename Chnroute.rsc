@@ -1164,9 +1164,10 @@ add address=103.198.124.0/22 list=Chnroute
 add address=103.200.136.0/21 list=Chnroute
 add address=103.200.144.0/21 list=Chnroute
 add address=103.200.220.0/22 list=Chnroute
-add address=103.200.224.0/24 list=Chnroute
+add address=103.200.224.0/23 list=Chnroute
 add address=103.200.228.0/24 list=Chnroute
-add address=103.200.232.0/24 list=Chnroute
+add address=103.200.232.0/23 list=Chnroute
+add address=103.200.234.0/24 list=Chnroute
 add address=103.201.192.0/24 list=Chnroute
 add address=103.201.196.0/24 list=Chnroute
 add address=103.201.200.0/24 list=Chnroute
@@ -1316,6 +1317,7 @@ add address=103.240.124.0/22 list=Chnroute
 add address=103.240.244.0/22 list=Chnroute
 add address=103.241.95.0/24 list=Chnroute
 add address=103.241.220.0/22 list=Chnroute
+add address=103.242.128.0/24 list=Chnroute
 add address=103.242.168.0/23 list=Chnroute
 add address=103.242.172.0/22 list=Chnroute
 add address=103.242.212.0/22 list=Chnroute
@@ -2676,6 +2678,7 @@ add address=162.105.0.0/16 list=Chnroute
 add address=163.0.0.0/16 list=Chnroute
 add address=163.47.4.0/22 list=Chnroute
 add address=163.52.28.0/23 list=Chnroute
+add address=163.52.246.0/23 list=Chnroute
 add address=163.53.44.0/23 list=Chnroute
 add address=163.53.60.0/22 list=Chnroute
 add address=163.53.88.0/21 list=Chnroute
@@ -2896,8 +2899,7 @@ add address=202.47.104.0/21 list=Chnroute
 add address=202.51.32.0/20 list=Chnroute
 add address=202.57.192.0/23 list=Chnroute
 add address=202.57.196.0/22 list=Chnroute
-add address=202.57.200.0/23 list=Chnroute
-add address=202.57.202.0/24 list=Chnroute
+add address=202.57.200.0/22 list=Chnroute
 add address=202.57.204.0/23 list=Chnroute
 add address=202.59.214.0/23 list=Chnroute
 add address=202.60.112.0/20 list=Chnroute
