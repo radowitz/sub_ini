@@ -767,6 +767,7 @@ add address=101.254.32.0/19 list=Chnroute
 add address=101.254.64.0/18 list=Chnroute
 add address=101.254.128.0/17 list=Chnroute
 add address=102.141.200.0/24 list=Chnroute
+add address=102.220.89.0/24 list=Chnroute
 add address=102.220.90.0/24 list=Chnroute
 add address=103.1.8.0/22 list=Chnroute
 add address=103.1.20.0/22 list=Chnroute
