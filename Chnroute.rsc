@@ -364,7 +364,6 @@ add address=45.12.88.0/24 list=Chnroute
 add address=45.12.90.0/24 list=Chnroute
 add address=45.40.192.0/18 list=Chnroute
 add address=45.61.200.0/23 list=Chnroute
-add address=45.61.226.0/24 list=Chnroute
 add address=45.65.20.0/22 list=Chnroute
 add address=45.67.223.0/24 list=Chnroute
 add address=45.81.34.0/24 list=Chnroute
