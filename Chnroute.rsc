@@ -2991,7 +2991,6 @@ add address=202.170.216.0/21 list=Chnroute
 add address=202.173.8.0/22 list=Chnroute
 add address=202.173.14.0/23 list=Chnroute
 add address=202.173.224.0/19 list=Chnroute
-add address=202.179.240.0/20 list=Chnroute
 add address=202.181.28.0/24 list=Chnroute
 add address=202.181.120.0/21 list=Chnroute
 add address=202.189.3.0/24 list=Chnroute
