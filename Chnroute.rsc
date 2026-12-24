@@ -1020,12 +1020,8 @@ add address=103.97.60.0/24 list=Chnroute
 add address=103.97.112.0/22 list=Chnroute
 add address=103.98.44.0/22 list=Chnroute
 add address=103.98.75.0/24 list=Chnroute
-add address=103.98.125.0/24 list=Chnroute
-add address=103.98.127.0/24 list=Chnroute
 add address=103.98.220.0/22 list=Chnroute
 add address=103.98.224.0/22 list=Chnroute
-add address=103.98.248.0/23 list=Chnroute
-add address=103.98.252.0/22 list=Chnroute
 add address=103.99.178.0/24 list=Chnroute
 add address=103.100.64.0/22 list=Chnroute
 add address=103.101.124.0/23 list=Chnroute
