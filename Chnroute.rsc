@@ -2503,7 +2503,6 @@ add address=132.237.134.0/24 list=Chnroute
 add address=133.226.32.0/20 list=Chnroute
 add address=134.175.0.0/16 list=Chnroute
 add address=138.113.30.0/24 list=Chnroute
-add address=138.113.40.0/24 list=Chnroute
 add address=138.113.59.0/24 list=Chnroute
 add address=138.113.94.0/24 list=Chnroute
 add address=138.113.96.0/22 list=Chnroute
